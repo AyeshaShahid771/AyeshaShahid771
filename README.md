@@ -224,9 +224,6 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&border_radius=18&bg_color=135,1E3A8A,6D28D9&title_color=FFC53D&text_color=FFFFFF&icon_color=22D3EE&ring_color=FFC53D&rank_icon=github&text_bold=true" alt="GitHub stats" height="180"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&langs_count=6&card_width=400&hide_border=true&border_radius=18&bg_color=135,4C1D95,9D174D&title_color=FFC53D&text_color=FFFFFF" alt="Top languages" height="180"/>
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&border_radius=18&background=135,064E3B,0E7490&ring=FFC53D&fire=FB923C&currStreakLabel=FFC53D&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D1FAE5&stroke=FFFFFF" alt="GitHub streak" height="180"/>
-</p>
 
 ## 💐 Contact
 
