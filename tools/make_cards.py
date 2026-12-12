@@ -147,7 +147,7 @@ ICON = {
  "data": '<rect class="br" x="4" y="4" width="4" height="16" rx="1.5" fill="#FFF"/><rect class="br n2" x="10" y="4" width="4" height="16" rx="1.5" fill="#FFF"/><rect class="br n3" x="16" y="4" width="4" height="16" rx="1.5" fill="#FFF"/>',
  "fullstack": '<path class="ly" d="M12 3 L21 7.5 L12 12 L3 7.5Z" fill="#FFF"/><path d="M12 8.5 L21 13 L12 17.5 L3 13Z" fill="#FFF" opacity=".7" transform="translate(0 -1)"/><path class="ly lb" d="M12 12 L21 16.5 L12 21 L3 16.5Z" fill="#FFF" opacity=".45"/>',
 }
-ROLES = [("role-ai", "ai", "AI/ML Engineer", "#3B5BFF"), ("role-data", "data", "Data Engineer", "#EC4899"), ("role-fullstack", "fullstack", "Full Stack Developer", "#F97316")]
+ROLES = [("key-ai", "ai", "AI/ML Engineer", "#3B5BFF"), ("key-data", "data", "Data Engineer", "#EC4899"), ("key-fullstack", "fullstack", "Full Stack Developer", "#F97316")]
 for i, (n, key, label, c) in enumerate(ROLES):
     tw = round(len(label) * 10.2); w = tw + 84; H = 48; bw = w - 8
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="64" viewBox="0 0 %d 64" role="img" aria-label="%s">' % (w, w, E(label))

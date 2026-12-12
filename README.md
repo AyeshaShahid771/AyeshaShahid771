@@ -1,11 +1,11 @@
 <a href="https://ayeshashahid771.github.io/AyeshaShahid771/">
-  <img src="./assets/intro.svg" alt="Ayesha Shahid — AI/ML Engineer, LLM and Agentic Systems" width="100%"/>
+  <img src="./assets/banner-v2.svg" alt="Ayesha Shahid — AI/ML Engineer, LLM and Agentic Systems" width="100%"/>
 </a>
 
 <p align="center">
-  <img src="./assets/cards/role-ai.svg" alt="AI/ML Engineer" height="54"/>
-  <img src="./assets/cards/role-data.svg" alt="Data Engineer" height="54"/>
-  <img src="./assets/cards/role-fullstack.svg" alt="Full Stack Developer" height="54"/>
+  <img src="./assets/cards/key-ai.svg" alt="AI/ML Engineer" height="54"/>
+  <img src="./assets/cards/key-data.svg" alt="Data Engineer" height="54"/>
+  <img src="./assets/cards/key-fullstack.svg" alt="Full Stack Developer" height="54"/>
 </p>
 
 ## About
@@ -221,11 +221,11 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&border_radius=18&bg_color=135,2563EB,7C3AED&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFC53D&ring_color=FFC53D&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&hide_border=true&border_radius=18&bg_color=135,DB2777,EA580C&title_color=FFFFFF&text_color=FFFFFF" alt="Top languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&border_radius=18&bg_color=135,1E3A8A,6D28D9&title_color=FFC53D&text_color=FFFFFF&icon_color=22D3EE&ring_color=FFC53D&rank_icon=github&text_bold=true" alt="GitHub stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&langs_count=6&card_width=400&hide_border=true&border_radius=18&bg_color=135,4C1D95,9D174D&title_color=FFC53D&text_color=FFFFFF" alt="Top languages" height="180"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&border_radius=18&background=135,059669,0891B2&ring=FFC53D&fire=FFC53D&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=E6FFFA&stroke=FFFFFF55" alt="GitHub streak" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&border_radius=18&background=135,064E3B,0E7490&ring=FFC53D&fire=FB923C&currStreakLabel=FFC53D&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D1FAE5&stroke=FFFFFF" alt="GitHub streak" height="180"/>
 </p>
 
 ## Contact
