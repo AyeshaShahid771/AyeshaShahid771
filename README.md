@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://ayeshashahid771.github.io/AyeshaShahid771/"><img src="https://img.shields.io/badge/View_animated_portfolio-7C9CFF?style=for-the-badge&logoColor=0B1020&logo=githubpages" alt="View animated portfolio" height="32"/></a>
-  <a href="mailto:ayeshashahid771771@gmail.com"><img src="https://img.shields.io/badge/Email_me-F5C451?style=for-the-badge&logo=gmail&logoColor=0B1020" alt="Email" height="32"/></a>
-  <img src="https://komarev.com/ghpvc/?username=AyeshaShahid771&style=for-the-badge&color=16224A&label=PROFILE+VIEWS" alt="Profile views" height="32"/>
+  <a href="https://ayeshashahid771.github.io/AyeshaShahid771/"><img src="https://img.shields.io/badge/View_animated_portfolio-1F3FE6?style=for-the-badge&logoColor=FFFFFF&logo=githubpages" alt="View animated portfolio" height="32"/></a>
+  <a href="mailto:ayeshashahid771771@gmail.com"><img src="https://img.shields.io/badge/Email_me-FFC53D?style=for-the-badge&logo=gmail&logoColor=0E1B3D" alt="Email" height="32"/></a>
+  <img src="https://komarev.com/ghpvc/?username=AyeshaShahid771&style=for-the-badge&color=0E1B3D&label=PROFILE+VIEWS" alt="Profile views" height="32"/>
 </p>
 
 ## About
@@ -40,130 +40,130 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 **Agentic AI & LLM engineering**
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-0B1020?style=for-the-badge&labelColor=0B1020&logo=langchain&logoColor=5EEAD4" alt="LangChain" height="28"/>
-  <img src="https://img.shields.io/badge/LangGraph-0B1020?style=for-the-badge&labelColor=0B1020&logo=langgraph&logoColor=5EEAD4" alt="LangGraph" height="28"/>
-  <img src="https://img.shields.io/badge/LlamaIndex-0B1020?style=for-the-badge&labelColor=0B1020&logo=llamaindex&logoColor=F5C451" alt="LlamaIndex" height="28"/>
-  <img src="https://img.shields.io/badge/CrewAI-0B1020?style=for-the-badge&labelColor=0B1020&logo=crewai&logoColor=FF6B6B" alt="CrewAI" height="28"/>
-  <img src="https://img.shields.io/badge/AutoGen-0B1020?style=for-the-badge&labelColor=0B1020" alt="AutoGen" height="28"/>
-  <img src="https://img.shields.io/badge/ReAct_agents-0B1020?style=for-the-badge&labelColor=0B1020" alt="ReAct agents" height="28"/>
-  <img src="https://img.shields.io/badge/Multi--agent_orchestration-0B1020?style=for-the-badge&labelColor=0B1020" alt="Multi-agent orchestration" height="28"/>
-  <img src="https://img.shields.io/badge/Function_calling-0B1020?style=for-the-badge&labelColor=0B1020" alt="Function calling" height="28"/>
-  <img src="https://img.shields.io/badge/Structured_outputs-0B1020?style=for-the-badge&labelColor=0B1020" alt="Structured outputs" height="28"/>
-  <img src="https://img.shields.io/badge/MCP-0B1020?style=for-the-badge&labelColor=0B1020&logo=modelcontextprotocol&logoColor=EEF2FF" alt="MCP" height="28"/>
+  <img src="https://img.shields.io/badge/LangChain-0E1B3D?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangChain" height="28"/>
+  <img src="https://img.shields.io/badge/LangGraph-0E1B3D?style=for-the-badge&logo=langgraph&logoColor=FFFFFF" alt="LangGraph" height="28"/>
+  <img src="https://img.shields.io/badge/LlamaIndex-0E1B3D?style=for-the-badge&logo=llamaindex&logoColor=FFFFFF" alt="LlamaIndex" height="28"/>
+  <img src="https://img.shields.io/badge/CrewAI-0E1B3D?style=for-the-badge&logo=crewai&logoColor=FFFFFF" alt="CrewAI" height="28"/>
+  <img src="https://img.shields.io/badge/AutoGen-0E1B3D?style=for-the-badge" alt="AutoGen" height="28"/>
+  <img src="https://img.shields.io/badge/ReAct_agents-0E1B3D?style=for-the-badge" alt="ReAct agents" height="28"/>
+  <img src="https://img.shields.io/badge/Multi--agent_orchestration-0E1B3D?style=for-the-badge" alt="Multi-agent orchestration" height="28"/>
+  <img src="https://img.shields.io/badge/Function_calling-0E1B3D?style=for-the-badge" alt="Function calling" height="28"/>
+  <img src="https://img.shields.io/badge/Structured_outputs-0E1B3D?style=for-the-badge" alt="Structured outputs" height="28"/>
+  <img src="https://img.shields.io/badge/MCP-0E1B3D?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP" height="28"/>
 </p>
 
 **Models & multimodal**
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI_GPT--4o-0B1020?style=for-the-badge&labelColor=0B1020&logo=openai&logoColor=EEF2FF" alt="OpenAI GPT-4o" height="28"/>
-  <img src="https://img.shields.io/badge/Claude-0B1020?style=for-the-badge&labelColor=0B1020&logo=anthropic&logoColor=D97757" alt="Claude" height="28"/>
-  <img src="https://img.shields.io/badge/Gemini-0B1020?style=for-the-badge&labelColor=0B1020&logo=googlegemini&logoColor=8E75B2" alt="Gemini" height="28"/>
-  <img src="https://img.shields.io/badge/Llama-0B1020?style=for-the-badge&labelColor=0B1020&logo=meta&logoColor=0467DF" alt="Llama" height="28"/>
-  <img src="https://img.shields.io/badge/Mistral-0B1020?style=for-the-badge&labelColor=0B1020&logo=mistralai&logoColor=FA520F" alt="Mistral" height="28"/>
-  <img src="https://img.shields.io/badge/Groq-0B1020?style=for-the-badge&labelColor=0B1020" alt="Groq" height="28"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-0B1020?style=for-the-badge&labelColor=0B1020&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" height="28"/>
-  <img src="https://img.shields.io/badge/Ollama-0B1020?style=for-the-badge&labelColor=0B1020&logo=ollama&logoColor=EEF2FF" alt="Ollama" height="28"/>
-  <img src="https://img.shields.io/badge/vLLM-0B1020?style=for-the-badge&labelColor=0B1020" alt="vLLM" height="28"/>
-  <img src="https://img.shields.io/badge/CLIP_%2F_BLIP-0B1020?style=for-the-badge&labelColor=0B1020" alt="CLIP / BLIP" height="28"/>
+  <img src="https://img.shields.io/badge/OpenAI_GPT--4o-0E1B3D?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI GPT-4o" height="28"/>
+  <img src="https://img.shields.io/badge/Claude-0E1B3D?style=for-the-badge&logo=anthropic&logoColor=FFFFFF" alt="Claude" height="28"/>
+  <img src="https://img.shields.io/badge/Gemini-0E1B3D?style=for-the-badge&logo=googlegemini&logoColor=FFFFFF" alt="Gemini" height="28"/>
+  <img src="https://img.shields.io/badge/Llama-0E1B3D?style=for-the-badge&logo=meta&logoColor=FFFFFF" alt="Llama" height="28"/>
+  <img src="https://img.shields.io/badge/Mistral-0E1B3D?style=for-the-badge&logo=mistralai&logoColor=FFFFFF" alt="Mistral" height="28"/>
+  <img src="https://img.shields.io/badge/Groq-0E1B3D?style=for-the-badge" alt="Groq" height="28"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-0E1B3D?style=for-the-badge&logo=huggingface&logoColor=FFFFFF" alt="Hugging Face" height="28"/>
+  <img src="https://img.shields.io/badge/Ollama-0E1B3D?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama" height="28"/>
+  <img src="https://img.shields.io/badge/vLLM-0E1B3D?style=for-the-badge" alt="vLLM" height="28"/>
+  <img src="https://img.shields.io/badge/CLIP_%2F_BLIP-0E1B3D?style=for-the-badge" alt="CLIP / BLIP" height="28"/>
 </p>
 
 **RAG & vector search**
 
 <p>
-  <img src="https://img.shields.io/badge/Pinecone-0B1020?style=for-the-badge&labelColor=0B1020" alt="Pinecone" height="28"/>
-  <img src="https://img.shields.io/badge/FAISS-0B1020?style=for-the-badge&labelColor=0B1020" alt="FAISS" height="28"/>
-  <img src="https://img.shields.io/badge/Chroma-0B1020?style=for-the-badge&labelColor=0B1020" alt="Chroma" height="28"/>
-  <img src="https://img.shields.io/badge/pgvector-0B1020?style=for-the-badge&labelColor=0B1020&logo=postgresql&logoColor=4169E1" alt="pgvector" height="28"/>
-  <img src="https://img.shields.io/badge/Weaviate-0B1020?style=for-the-badge&labelColor=0B1020" alt="Weaviate" height="28"/>
-  <img src="https://img.shields.io/badge/Qdrant-0B1020?style=for-the-badge&labelColor=0B1020&logo=qdrant&logoColor=DC244C" alt="Qdrant" height="28"/>
-  <img src="https://img.shields.io/badge/BGE_embeddings-0B1020?style=for-the-badge&labelColor=0B1020" alt="BGE embeddings" height="28"/>
-  <img src="https://img.shields.io/badge/Hybrid_search-0B1020?style=for-the-badge&labelColor=0B1020" alt="Hybrid search" height="28"/>
-  <img src="https://img.shields.io/badge/Re--ranking-0B1020?style=for-the-badge&labelColor=0B1020" alt="Re-ranking" height="28"/>
+  <img src="https://img.shields.io/badge/Pinecone-0E1B3D?style=for-the-badge" alt="Pinecone" height="28"/>
+  <img src="https://img.shields.io/badge/FAISS-0E1B3D?style=for-the-badge" alt="FAISS" height="28"/>
+  <img src="https://img.shields.io/badge/Chroma-0E1B3D?style=for-the-badge" alt="Chroma" height="28"/>
+  <img src="https://img.shields.io/badge/pgvector-0E1B3D?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="pgvector" height="28"/>
+  <img src="https://img.shields.io/badge/Weaviate-0E1B3D?style=for-the-badge" alt="Weaviate" height="28"/>
+  <img src="https://img.shields.io/badge/Qdrant-0E1B3D?style=for-the-badge&logo=qdrant&logoColor=FFFFFF" alt="Qdrant" height="28"/>
+  <img src="https://img.shields.io/badge/BGE_embeddings-0E1B3D?style=for-the-badge" alt="BGE embeddings" height="28"/>
+  <img src="https://img.shields.io/badge/Hybrid_search-0E1B3D?style=for-the-badge" alt="Hybrid search" height="28"/>
+  <img src="https://img.shields.io/badge/Re--ranking-0E1B3D?style=for-the-badge" alt="Re-ranking" height="28"/>
 </p>
 
 **Fine-tuning & evaluation**
 
 <p>
-  <img src="https://img.shields.io/badge/Oumi-0B1020?style=for-the-badge&labelColor=0B1020" alt="Oumi" height="28"/>
-  <img src="https://img.shields.io/badge/Transformers-0B1020?style=for-the-badge&labelColor=0B1020&logo=huggingface&logoColor=FFD21E" alt="Transformers" height="28"/>
-  <img src="https://img.shields.io/badge/PEFT_%2F_LoRA_%2F_QLoRA-0B1020?style=for-the-badge&labelColor=0B1020" alt="PEFT / LoRA / QLoRA" height="28"/>
-  <img src="https://img.shields.io/badge/Qwen2.5-0B1020?style=for-the-badge&labelColor=0B1020" alt="Qwen2.5" height="28"/>
-  <img src="https://img.shields.io/badge/Gemma-0B1020?style=for-the-badge&labelColor=0B1020&logo=google&logoColor=4285F4" alt="Gemma" height="28"/>
-  <img src="https://img.shields.io/badge/LangSmith-0B1020?style=for-the-badge&labelColor=0B1020&logo=langchain&logoColor=5EEAD4" alt="LangSmith" height="28"/>
-  <img src="https://img.shields.io/badge/RAGAS-0B1020?style=for-the-badge&labelColor=0B1020" alt="RAGAS" height="28"/>
-  <img src="https://img.shields.io/badge/Guardrails-0B1020?style=for-the-badge&labelColor=0B1020" alt="Guardrails" height="28"/>
-  <img src="https://img.shields.io/badge/Human--in--the--loop-0B1020?style=for-the-badge&labelColor=0B1020" alt="Human-in-the-loop" height="28"/>
+  <img src="https://img.shields.io/badge/Oumi-0E1B3D?style=for-the-badge" alt="Oumi" height="28"/>
+  <img src="https://img.shields.io/badge/Transformers-0E1B3D?style=for-the-badge&logo=huggingface&logoColor=FFFFFF" alt="Transformers" height="28"/>
+  <img src="https://img.shields.io/badge/PEFT_%2F_LoRA_%2F_QLoRA-0E1B3D?style=for-the-badge" alt="PEFT / LoRA / QLoRA" height="28"/>
+  <img src="https://img.shields.io/badge/Qwen2.5-0E1B3D?style=for-the-badge" alt="Qwen2.5" height="28"/>
+  <img src="https://img.shields.io/badge/Gemma-0E1B3D?style=for-the-badge&logo=google&logoColor=FFFFFF" alt="Gemma" height="28"/>
+  <img src="https://img.shields.io/badge/LangSmith-0E1B3D?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangSmith" height="28"/>
+  <img src="https://img.shields.io/badge/RAGAS-0E1B3D?style=for-the-badge" alt="RAGAS" height="28"/>
+  <img src="https://img.shields.io/badge/Guardrails-0E1B3D?style=for-the-badge" alt="Guardrails" height="28"/>
+  <img src="https://img.shields.io/badge/Human--in--the--loop-0E1B3D?style=for-the-badge" alt="Human-in-the-loop" height="28"/>
 </p>
 
 **Machine learning**
 
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-0B1020?style=for-the-badge&labelColor=0B1020&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" height="28"/>
-  <img src="https://img.shields.io/badge/TensorFlow-0B1020?style=for-the-badge&labelColor=0B1020&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" height="28"/>
-  <img src="https://img.shields.io/badge/scikit--learn-0B1020?style=for-the-badge&labelColor=0B1020&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" height="28"/>
-  <img src="https://img.shields.io/badge/XGBoost-0B1020?style=for-the-badge&labelColor=0B1020" alt="XGBoost" height="28"/>
-  <img src="https://img.shields.io/badge/LightGBM-0B1020?style=for-the-badge&labelColor=0B1020" alt="LightGBM" height="28"/>
-  <img src="https://img.shields.io/badge/MLflow-0B1020?style=for-the-badge&labelColor=0B1020&logo=mlflow&logoColor=0194E2" alt="MLflow" height="28"/>
-  <img src="https://img.shields.io/badge/Pandas-0B1020?style=for-the-badge&labelColor=0B1020&logo=pandas&logoColor=EEF2FF" alt="Pandas" height="28"/>
-  <img src="https://img.shields.io/badge/NumPy-0B1020?style=for-the-badge&labelColor=0B1020&logo=numpy&logoColor=4DABCF" alt="NumPy" height="28"/>
-  <img src="https://img.shields.io/badge/Plotly-0B1020?style=for-the-badge&labelColor=0B1020&logo=plotly&logoColor=7C9CFF" alt="Plotly" height="28"/>
+  <img src="https://img.shields.io/badge/PyTorch-0E1B3D?style=for-the-badge&logo=pytorch&logoColor=FFFFFF" alt="PyTorch" height="28"/>
+  <img src="https://img.shields.io/badge/TensorFlow-0E1B3D?style=for-the-badge&logo=tensorflow&logoColor=FFFFFF" alt="TensorFlow" height="28"/>
+  <img src="https://img.shields.io/badge/scikit--learn-0E1B3D?style=for-the-badge&logo=scikitlearn&logoColor=FFFFFF" alt="scikit-learn" height="28"/>
+  <img src="https://img.shields.io/badge/XGBoost-0E1B3D?style=for-the-badge" alt="XGBoost" height="28"/>
+  <img src="https://img.shields.io/badge/LightGBM-0E1B3D?style=for-the-badge" alt="LightGBM" height="28"/>
+  <img src="https://img.shields.io/badge/MLflow-0E1B3D?style=for-the-badge&logo=mlflow&logoColor=FFFFFF" alt="MLflow" height="28"/>
+  <img src="https://img.shields.io/badge/Pandas-0E1B3D?style=for-the-badge&logo=pandas&logoColor=FFFFFF" alt="Pandas" height="28"/>
+  <img src="https://img.shields.io/badge/NumPy-0E1B3D?style=for-the-badge&logo=numpy&logoColor=FFFFFF" alt="NumPy" height="28"/>
+  <img src="https://img.shields.io/badge/Plotly-0E1B3D?style=for-the-badge&logo=plotly&logoColor=FFFFFF" alt="Plotly" height="28"/>
 </p>
 
 **Backend & data**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0B1020?style=for-the-badge&labelColor=0B1020&logo=python&logoColor=FFD43B" alt="Python" height="28"/>
-  <img src="https://img.shields.io/badge/FastAPI-0B1020?style=for-the-badge&labelColor=0B1020&logo=fastapi&logoColor=009688" alt="FastAPI" height="28"/>
-  <img src="https://img.shields.io/badge/Flask-0B1020?style=for-the-badge&labelColor=0B1020&logo=flask&logoColor=EEF2FF" alt="Flask" height="28"/>
-  <img src="https://img.shields.io/badge/WebSockets-0B1020?style=for-the-badge&labelColor=0B1020" alt="WebSockets" height="28"/>
-  <img src="https://img.shields.io/badge/Pydantic-0B1020?style=for-the-badge&labelColor=0B1020&logo=pydantic&logoColor=E92063" alt="Pydantic" height="28"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-0B1020?style=for-the-badge&labelColor=0B1020&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" height="28"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-0B1020?style=for-the-badge&labelColor=0B1020&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="28"/>
-  <img src="https://img.shields.io/badge/MySQL-0B1020?style=for-the-badge&labelColor=0B1020&logo=mysql&logoColor=4479A1" alt="MySQL" height="28"/>
-  <img src="https://img.shields.io/badge/MongoDB-0B1020?style=for-the-badge&labelColor=0B1020&logo=mongodb&logoColor=47A248" alt="MongoDB" height="28"/>
-  <img src="https://img.shields.io/badge/Redis-0B1020?style=for-the-badge&labelColor=0B1020&logo=redis&logoColor=FF4438" alt="Redis" height="28"/>
-  <img src="https://img.shields.io/badge/Supabase-0B1020?style=for-the-badge&labelColor=0B1020&logo=supabase&logoColor=3FCF8E" alt="Supabase" height="28"/>
-  <img src="https://img.shields.io/badge/Convex-0B1020?style=for-the-badge&labelColor=0B1020" alt="Convex" height="28"/>
+  <img src="https://img.shields.io/badge/Python-0E1B3D?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" height="28"/>
+  <img src="https://img.shields.io/badge/FastAPI-0E1B3D?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" height="28"/>
+  <img src="https://img.shields.io/badge/Flask-0E1B3D?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask" height="28"/>
+  <img src="https://img.shields.io/badge/WebSockets-0E1B3D?style=for-the-badge" alt="WebSockets" height="28"/>
+  <img src="https://img.shields.io/badge/Pydantic-0E1B3D?style=for-the-badge&logo=pydantic&logoColor=FFFFFF" alt="Pydantic" height="28"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-0E1B3D?style=for-the-badge&logo=sqlalchemy&logoColor=FFFFFF" alt="SQLAlchemy" height="28"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0E1B3D?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" height="28"/>
+  <img src="https://img.shields.io/badge/MySQL-0E1B3D?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL" height="28"/>
+  <img src="https://img.shields.io/badge/MongoDB-0E1B3D?style=for-the-badge&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" height="28"/>
+  <img src="https://img.shields.io/badge/Redis-0E1B3D?style=for-the-badge&logo=redis&logoColor=FFFFFF" alt="Redis" height="28"/>
+  <img src="https://img.shields.io/badge/Supabase-0E1B3D?style=for-the-badge&logo=supabase&logoColor=FFFFFF" alt="Supabase" height="28"/>
+  <img src="https://img.shields.io/badge/Convex-0E1B3D?style=for-the-badge" alt="Convex" height="28"/>
 </p>
 
 **Cloud & DevOps**
 
 <p>
-  <img src="https://img.shields.io/badge/AWS_SageMaker-0B1020?style=for-the-badge&labelColor=0B1020&logo=amazonwebservices&logoColor=FF9900" alt="AWS SageMaker" height="28"/>
-  <img src="https://img.shields.io/badge/AWS_Lambda-0B1020?style=for-the-badge&labelColor=0B1020&logo=awslambda&logoColor=FF9900" alt="AWS Lambda" height="28"/>
-  <img src="https://img.shields.io/badge/GCP_Vertex_AI-0B1020?style=for-the-badge&labelColor=0B1020&logo=googlecloud&logoColor=4285F4" alt="GCP Vertex AI" height="28"/>
-  <img src="https://img.shields.io/badge/Cloud_Run-0B1020?style=for-the-badge&labelColor=0B1020&logo=googlecloud&logoColor=4285F4" alt="Cloud Run" height="28"/>
-  <img src="https://img.shields.io/badge/Docker-0B1020?style=for-the-badge&labelColor=0B1020&logo=docker&logoColor=2496ED" alt="Docker" height="28"/>
-  <img src="https://img.shields.io/badge/Kubernetes-0B1020?style=for-the-badge&labelColor=0B1020&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" height="28"/>
-  <img src="https://img.shields.io/badge/Terraform-0B1020?style=for-the-badge&labelColor=0B1020&logo=terraform&logoColor=844FBA" alt="Terraform" height="28"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-0B1020?style=for-the-badge&labelColor=0B1020&logo=githubactions&logoColor=2088FF" alt="CI/CD" height="28"/>
-  <img src="https://img.shields.io/badge/Nginx-0B1020?style=for-the-badge&labelColor=0B1020&logo=nginx&logoColor=009639" alt="Nginx" height="28"/>
+  <img src="https://img.shields.io/badge/AWS_SageMaker-0E1B3D?style=for-the-badge&logo=amazonwebservices&logoColor=FFFFFF" alt="AWS SageMaker" height="28"/>
+  <img src="https://img.shields.io/badge/AWS_Lambda-0E1B3D?style=for-the-badge&logo=awslambda&logoColor=FFFFFF" alt="AWS Lambda" height="28"/>
+  <img src="https://img.shields.io/badge/GCP_Vertex_AI-0E1B3D?style=for-the-badge&logo=googlecloud&logoColor=FFFFFF" alt="GCP Vertex AI" height="28"/>
+  <img src="https://img.shields.io/badge/Cloud_Run-0E1B3D?style=for-the-badge&logo=googlecloud&logoColor=FFFFFF" alt="Cloud Run" height="28"/>
+  <img src="https://img.shields.io/badge/Docker-0E1B3D?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker" height="28"/>
+  <img src="https://img.shields.io/badge/Kubernetes-0E1B3D?style=for-the-badge&logo=kubernetes&logoColor=FFFFFF" alt="Kubernetes" height="28"/>
+  <img src="https://img.shields.io/badge/Terraform-0E1B3D?style=for-the-badge&logo=terraform&logoColor=FFFFFF" alt="Terraform" height="28"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-0E1B3D?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" alt="CI/CD" height="28"/>
+  <img src="https://img.shields.io/badge/Nginx-0E1B3D?style=for-the-badge&logo=nginx&logoColor=FFFFFF" alt="Nginx" height="28"/>
 </p>
 
 **Frontend & automation**
 
 <p>
-  <img src="https://img.shields.io/badge/React-0B1020?style=for-the-badge&labelColor=0B1020&logo=react&logoColor=61DAFB" alt="React" height="28"/>
-  <img src="https://img.shields.io/badge/Next.js-0B1020?style=for-the-badge&labelColor=0B1020&logo=nextdotjs&logoColor=EEF2FF" alt="Next.js" height="28"/>
-  <img src="https://img.shields.io/badge/TypeScript-0B1020?style=for-the-badge&labelColor=0B1020&logo=typescript&logoColor=3178C6" alt="TypeScript" height="28"/>
-  <img src="https://img.shields.io/badge/React_Native-0B1020?style=for-the-badge&labelColor=0B1020&logo=react&logoColor=61DAFB" alt="React Native" height="28"/>
-  <img src="https://img.shields.io/badge/Expo-0B1020?style=for-the-badge&labelColor=0B1020&logo=expo&logoColor=EEF2FF" alt="Expo" height="28"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0B1020?style=for-the-badge&labelColor=0B1020&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="28"/>
-  <img src="https://img.shields.io/badge/Playwright-0B1020?style=for-the-badge&labelColor=0B1020" alt="Playwright" height="28"/>
-  <img src="https://img.shields.io/badge/Selenium-0B1020?style=for-the-badge&labelColor=0B1020&logo=selenium&logoColor=43B02A" alt="Selenium" height="28"/>
+  <img src="https://img.shields.io/badge/React-0E1B3D?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React" height="28"/>
+  <img src="https://img.shields.io/badge/Next.js-0E1B3D?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" height="28"/>
+  <img src="https://img.shields.io/badge/TypeScript-0E1B3D?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" height="28"/>
+  <img src="https://img.shields.io/badge/React_Native-0E1B3D?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React Native" height="28"/>
+  <img src="https://img.shields.io/badge/Expo-0E1B3D?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" height="28"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0E1B3D?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" height="28"/>
+  <img src="https://img.shields.io/badge/Playwright-0E1B3D?style=for-the-badge" alt="Playwright" height="28"/>
+  <img src="https://img.shields.io/badge/Selenium-0E1B3D?style=for-the-badge&logo=selenium&logoColor=FFFFFF" alt="Selenium" height="28"/>
 </p>
 
 **APIs & security**
 
 <p>
-  <img src="https://img.shields.io/badge/JWT-0B1020?style=for-the-badge&labelColor=0B1020&logo=jsonwebtokens&logoColor=EEF2FF" alt="JWT" height="28"/>
-  <img src="https://img.shields.io/badge/OAuth_2.0-0B1020?style=for-the-badge&labelColor=0B1020" alt="OAuth 2.0" height="28"/>
-  <img src="https://img.shields.io/badge/Stripe-0B1020?style=for-the-badge&labelColor=0B1020&logo=stripe&logoColor=635BFF" alt="Stripe" height="28"/>
-  <img src="https://img.shields.io/badge/Clerk-0B1020?style=for-the-badge&labelColor=0B1020&logo=clerk&logoColor=6C47FF" alt="Clerk" height="28"/>
-  <img src="https://img.shields.io/badge/RBAC-0B1020?style=for-the-badge&labelColor=0B1020" alt="RBAC" height="28"/>
-  <img src="https://img.shields.io/badge/Audit_logging-0B1020?style=for-the-badge&labelColor=0B1020" alt="Audit logging" height="28"/>
-  <img src="https://img.shields.io/badge/pytest-0B1020?style=for-the-badge&labelColor=0B1020&logo=pytest&logoColor=0A9EDC" alt="pytest" height="28"/>
-  <img src="https://img.shields.io/badge/Git-0B1020?style=for-the-badge&labelColor=0B1020&logo=git&logoColor=F05032" alt="Git" height="28"/>
+  <img src="https://img.shields.io/badge/JWT-0E1B3D?style=for-the-badge&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" height="28"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-0E1B3D?style=for-the-badge" alt="OAuth 2.0" height="28"/>
+  <img src="https://img.shields.io/badge/Stripe-0E1B3D?style=for-the-badge&logo=stripe&logoColor=FFFFFF" alt="Stripe" height="28"/>
+  <img src="https://img.shields.io/badge/Clerk-0E1B3D?style=for-the-badge&logo=clerk&logoColor=FFFFFF" alt="Clerk" height="28"/>
+  <img src="https://img.shields.io/badge/RBAC-0E1B3D?style=for-the-badge" alt="RBAC" height="28"/>
+  <img src="https://img.shields.io/badge/Audit_logging-0E1B3D?style=for-the-badge" alt="Audit logging" height="28"/>
+  <img src="https://img.shields.io/badge/pytest-0E1B3D?style=for-the-badge&logo=pytest&logoColor=FFFFFF" alt="pytest" height="28"/>
+  <img src="https://img.shields.io/badge/Git-0E1B3D?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git" height="28"/>
 </p>
 
 ## Experience
@@ -180,19 +180,19 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&bg_color=0B1020&title_color=7C9CFF&text_color=C9D4FF&icon_color=F5C451&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&hide_border=true&bg_color=0B1020&title_color=7C9CFF&text_color=C9D4FF" alt="Top languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&bg_color=0E1B3D&title_color=FFC53D&text_color=FFFFFF&icon_color=FFC53D&rank_icon=github" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&hide_border=true&bg_color=0E1B3D&title_color=FFC53D&text_color=FFFFFF" alt="Top languages" height="170"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&background=0B1020&ring=7C9CFF&fire=F5C451&currStreakLabel=F5C451&sideLabels=C9D4FF&currStreakNum=EEF2FF&sideNums=EEF2FF&dates=8090C0" alt="GitHub streak" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&background=0E1B3D&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&sideLabels=FFFFFF&currStreakNum=EEF2FF&sideNums=EEF2FF&dates=C9D4FF" alt="GitHub streak" height="170"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyeshaShahid771&bg_color=0B1020&color=7C9CFF&line=F5C451&point=EEF2FF&area=true&hide_border=true" alt="Contribution graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyeshaShahid771&bg_color=0E1B3D&color=FFFFFF&line=FFC53D&point=EEF2FF&area=true&hide_border=true" alt="Contribution graph" width="100%"/>
 </p>
 
 ## Contact
 
 <p>
-  <a href="mailto:ayeshashahid771771@gmail.com"><img src="https://img.shields.io/badge/ayeshashahid771771%40gmail.com-0B1020?style=for-the-badge&logo=gmail&logoColor=F5C451" alt="Email" height="28"/></a>
-  <a href="https://github.com/AyeshaShahid771"><img src="https://img.shields.io/badge/AyeshaShahid771-0B1020?style=for-the-badge&logo=github&logoColor=EEF2FF" alt="GitHub" height="28"/></a>
+  <a href="mailto:ayeshashahid771771@gmail.com"><img src="https://img.shields.io/badge/ayeshashahid771771%40gmail.com-0E1B3D?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" height="28"/></a>
+  <a href="https://github.com/AyeshaShahid771"><img src="https://img.shields.io/badge/AyeshaShahid771-0E1B3D?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" height="28"/></a>
 </p>

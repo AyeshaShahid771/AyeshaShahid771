@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Ayesha Shahid — AI/ML Engineer, LLM and Agentic Systems, Full-Stack and Production ML">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#111A36"/>
+      <stop offset="0" stop-color="#1F3FE6"/><stop offset="1" stop-color="#1631B8"/>
     </linearGradient>
     <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7C9CFF"/><stop offset="1" stop-color="#F5C451"/>
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFC53D"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7C9CFF" stop-opacity="0.35"/><stop offset="1" stop-color="#7C9CFF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="type"><rect x="72" y="236" height="40" width="0"><animate attributeName="width" from="0" to="512" dur="1.6s" begin="1.5s" fill="freeze" calcMode="discrete" values="0;32;64;96;128;160;192;224;256;288;320;352;384;416;448;480;512"/></rect></clipPath>
   </defs>
@@ -36,7 +36,7 @@
 
   <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
   <circle class="orb" cx="980" cy="150" r="260" fill="url(#glow)"/>
-  <g stroke="#1E2A52" stroke-width="1" opacity=".55">
+  <g stroke="#FFFFFF" stroke-width="1" opacity=".10">
     <path d="M0 105H1200M0 210H1200M0 315H1200M300 0V420M600 0V420M900 0V420"/>
   </g>
 
@@ -47,32 +47,30 @@
     <path class="link" d="M840 120 L1090 110"/><path class="link" d="M850 320 L1110 290"/>
   </g>
   <g>
-    <circle class="node" cx="960" cy="210" r="26" fill="#7C9CFF"/>
-    <circle class="node d2" cx="840" cy="120" r="13" fill="#F5C451"/>
-    <circle class="node d3" cx="1090" cy="110" r="13" fill="#5EEAD4"/>
-    <circle class="node d4" cx="1110" cy="290" r="13" fill="#F5C451"/>
-    <circle class="node d5" cx="850" cy="320" r="13" fill="#5EEAD4"/>
+    <circle class="node" cx="960" cy="210" r="26" fill="#FFC53D"/>
+    <circle class="node d2" cx="840" cy="120" r="13" fill="#FFFFFF"/>
+    <circle class="node d3" cx="1090" cy="110" r="13" fill="#FFFFFF"/>
+    <circle class="node d4" cx="1110" cy="290" r="13" fill="#FFFFFF"/>
+    <circle class="node d5" cx="850" cy="320" r="13" fill="#FFFFFF"/>
   </g>
-  <g class="m" font-size="13" fill="#9FB0E0">
-    <text x="960" y="215" text-anchor="middle" fill="#0B1020" font-weight="700">AGENT</text>
+  <g class="m" font-size="13" fill="#FFFFFF">
+    <text x="960" y="215" text-anchor="middle" fill="#0E1B3D" font-weight="700">AGENT</text>
     <text x="840" y="96" text-anchor="middle">RAG</text><text x="1090" y="86" text-anchor="middle">TOOLS</text>
     <text x="1110" y="322" text-anchor="middle">MEMORY</text><text x="850" y="352" text-anchor="middle">EVALS</text>
   </g>
-
-  <text class="m rise n1" x="72" y="104" font-size="16" fill="#F5C451" letter-spacing="3">HELLO, I'M</text>
-  <text class="f rise n2" x="70" y="184" font-size="76" font-weight="800" fill="#EEF2FF" letter-spacing="-1.5">Ayesha Shahid</text>
+  <text class="f rise n2" x="70" y="184" font-size="76" font-weight="800" fill="#FFFFFF" letter-spacing="-1.5">Ayesha Shahid</text>
   <path class="rule" d="M72 208H592" stroke="url(#ink)" stroke-width="4" stroke-linecap="round"/>
 
   <g clip-path="url(#type)">
-    <text class="m" x="72" y="264" font-size="24" fill="#C9D4FF">AI/ML Engineer · LLM &amp; Agentic Systems</text>
+    <text class="m" x="72" y="264" font-size="24" fill="#FFFFFF">AI/ML Engineer · LLM &amp; Agentic Systems</text>
   </g>
-  <rect class="cur" x="72" y="240" width="3" height="30" fill="#F5C451"><animate attributeName="x" dur="1.6s" begin="1.5s" fill="freeze" calcMode="discrete" values="72;104;136;168;200;232;264;296;328;360;392;424;456;488;520;552;584"/></rect>
+  <rect class="cur" x="72" y="240" width="3" height="30" fill="#FFC53D"><animate attributeName="x" dur="1.6s" begin="1.5s" fill="freeze" calcMode="discrete" values="72;104;136;168;200;232;264;296;328;360;392;424;456;488;520;552;584"/></rect>
 
   <g class="m" font-size="14" font-weight="600">
-    <g class="chip c1"><rect x="72" y="312" width="118" height="34" rx="17" fill="#16224A" stroke="#2C3C78"/><text x="131" y="334" text-anchor="middle" fill="#C9D4FF">LangGraph</text></g>
-    <g class="chip c2"><rect x="202" y="312" width="72" height="34" rx="17" fill="#16224A" stroke="#2C3C78"/><text x="238" y="334" text-anchor="middle" fill="#C9D4FF">RAG</text></g>
-    <g class="chip c3"><rect x="286" y="312" width="128" height="34" rx="17" fill="#16224A" stroke="#2C3C78"/><text x="350" y="334" text-anchor="middle" fill="#C9D4FF">Fine-tuning</text></g>
-    <g class="chip c4"><rect x="426" y="312" width="96" height="34" rx="17" fill="#16224A" stroke="#2C3C78"/><text x="474" y="334" text-anchor="middle" fill="#C9D4FF">FastAPI</text></g>
-    <g class="chip c5"><rect x="534" y="312" width="126" height="34" rx="17" fill="#16224A" stroke="#2C3C78"/><text x="597" y="334" text-anchor="middle" fill="#C9D4FF">AWS · GCP</text></g>
+    <g class="chip c1"><rect x="72" y="312" width="118" height="34" rx="17" fill="#1631B8" stroke="#FFFFFF" stroke-opacity=".55"/><text x="131" y="334" text-anchor="middle" fill="#FFFFFF">LangGraph</text></g>
+    <g class="chip c2"><rect x="202" y="312" width="72" height="34" rx="17" fill="#1631B8" stroke="#FFFFFF" stroke-opacity=".55"/><text x="238" y="334" text-anchor="middle" fill="#FFFFFF">RAG</text></g>
+    <g class="chip c3"><rect x="286" y="312" width="128" height="34" rx="17" fill="#1631B8" stroke="#FFFFFF" stroke-opacity=".55"/><text x="350" y="334" text-anchor="middle" fill="#FFFFFF">Fine-tuning</text></g>
+    <g class="chip c4"><rect x="426" y="312" width="96" height="34" rx="17" fill="#1631B8" stroke="#FFFFFF" stroke-opacity=".55"/><text x="474" y="334" text-anchor="middle" fill="#FFFFFF">FastAPI</text></g>
+    <g class="chip c5"><rect x="534" y="312" width="126" height="34" rx="17" fill="#1631B8" stroke="#FFFFFF" stroke-opacity=".55"/><text x="597" y="334" text-anchor="middle" fill="#FFFFFF">AWS · GCP</text></g>
   </g>
 </svg>
