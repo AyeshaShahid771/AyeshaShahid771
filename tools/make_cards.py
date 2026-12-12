@@ -139,27 +139,38 @@ o.append('</svg>')
 open(os.path.join(ROOT, "assets", "timeline.svg"), "w", encoding="utf-8").write("".join(o))
 print("cards:", sorted(os.listdir(OUT)))
 
-# role buttons under the banner
-ROLES = [("role-ai", "AI/ML Engineer", "#1F3FE6"), ("role-data", "Data Engineer", "#DB2777"), ("role-fullstack", "Full Stack Developer", "#EA580C")]
-for i, (n, label, c) in enumerate(ROLES):
-    tw = round(len(label) * 11.6); w = tw + 84; H = 54
-    lip, top = shade(c, -0.45), shade(c, 0.22)
-    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="76" viewBox="0 0 %d 76" role="img" aria-label="%s">' % (w, w, E(label))
-      + '<style>.b{animation:b 4s ease-in-out %.1fs infinite}@keyframes b{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(-4px)}}'
-        '.s{animation:s 5s ease-in-out %.1fs infinite}@keyframes s{0%%,50%%{transform:translateX(-150%%)}80%%,100%%{transform:translateX(320%%)}}'
-        '.d{animation:d 1.8s ease-in-out infinite}@keyframes d{0%%,100%%{opacity:1}50%%{opacity:.35}}'
-        '@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>' % (i * 0.5, i * 0.7)
-      + '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>' % (top, c)
-      + '<linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>'
-      + '<clipPath id="c"><rect width="%d" height="%d" rx="27"/></clipPath></defs>' % (w - 8, H)
-      + '<g class="b"><g transform="translate(4 6)">'
-      + '<rect x="3" y="12" width="%d" height="%d" rx="27" fill="#000" opacity=".16"/>' % (w - 14, H)
-      + '<rect y="8" width="%d" height="%d" rx="27" fill="%s"/>' % (w - 8, H, lip)
-      + '<rect width="%d" height="%d" rx="27" fill="url(#g)"/>' % (w - 8, H)
-      + '<rect x="6" y="4" width="%d" height="20" rx="14" fill="#FFF" opacity=".22"/>' % (w - 20)
-      + '<g clip-path="url(#c)"><rect class="s" width="%d" height="%d" fill="url(#h)" transform="skewX(-20)"/></g>' % ((w - 8) * 0.3, H)
-      + '<circle class="d" cx="30" cy="27" r="6" fill="#FFC53D" stroke="#FFF" stroke-width="2"/>'
-      + '<text x="48" y="34" font-family="%s" font-size="20" font-weight="800" fill="#FFF" textLength="%d" lengthAdjust="spacing">%s</text>' % (FONT, tw, E(label))
+# role buttons under the banner: ink keys that press down one after another,
+# each with a small moving icon in its own colour
+ICON = {
+ "ai": '<g stroke="#FFF" stroke-width="1.6" opacity=".7"><path d="M7 12 L17 6 M7 12 L17 18 M17 6 L17 18"/></g>'
+       '<circle class="n" cx="7" cy="12" r="3" fill="#FFF"/><circle class="n n2" cx="17" cy="6" r="3" fill="#FFF"/><circle class="n n3" cx="17" cy="18" r="3" fill="#FFF"/>',
+ "data": '<rect class="br" x="4" y="4" width="4" height="16" rx="1.5" fill="#FFF"/><rect class="br n2" x="10" y="4" width="4" height="16" rx="1.5" fill="#FFF"/><rect class="br n3" x="16" y="4" width="4" height="16" rx="1.5" fill="#FFF"/>',
+ "fullstack": '<path class="ly" d="M12 3 L21 7.5 L12 12 L3 7.5Z" fill="#FFF"/><path d="M12 8.5 L21 13 L12 17.5 L3 13Z" fill="#FFF" opacity=".7" transform="translate(0 -1)"/><path class="ly lb" d="M12 12 L21 16.5 L12 21 L3 16.5Z" fill="#FFF" opacity=".45"/>',
+}
+ROLES = [("role-ai", "ai", "AI/ML Engineer", "#3B5BFF"), ("role-data", "data", "Data Engineer", "#EC4899"), ("role-fullstack", "fullstack", "Full Stack Developer", "#F97316")]
+for i, (n, key, label, c) in enumerate(ROLES):
+    tw = round(len(label) * 10.6); w = tw + 104; H = 56; bw = w - 8
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="78" viewBox="0 0 %d 78" role="img" aria-label="%s">' % (w, w, E(label))
+      + '<style>'
+        '.k{animation:k 9s cubic-bezier(.3,.7,.3,1) %ds infinite}@keyframes k{0%%,10%%,100%%{transform:translateY(0)}3%%,6%%{transform:translateY(6px)}}'
+        '.gl{opacity:0;animation:gl 9s ease-out %ds infinite}@keyframes gl{0%%,3%%{opacity:0}7%%{opacity:1}34%%,100%%{opacity:0}}'
+        '.n{animation:n 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.n2{animation-delay:.6s}.n3{animation-delay:1.2s}@keyframes n{0%%,100%%{transform:scale(.6);opacity:.55}40%%{transform:scale(1);opacity:1}}'
+        '.br{animation:br 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}@keyframes br{0%%,100%%{transform:scaleY(.35)}50%%{transform:scaleY(1)}}'
+        '.ly{animation:ly 2.4s ease-in-out infinite}.lb{animation-name:lb}@keyframes ly{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(-2.5px)}}@keyframes lb{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(2.5px)}}'
+        '@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>' % (i * 3, i * 3)
+      + '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2C5E"/><stop offset="1" stop-color="#0E1B3D"/></linearGradient>'
+      + '<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient></defs>' % (shade(c, 0.2), shade(c, -0.15))
+      + '<g transform="translate(4 4)">'
+      + '<rect x="3" y="13" width="%d" height="%d" rx="18" fill="#0E1B3D" opacity=".18"/>' % (bw - 6, H)
+      + '<rect y="8" width="%d" height="%d" rx="18" fill="%s"/>' % (bw, H, shade(c, -0.35))
+      + '<g class="k">'
+      + '<rect width="%d" height="%d" rx="18" fill="url(#g)"/>' % (bw, H)
+      + '<rect x="1" y="1" width="%d" height="%d" rx="17" fill="none" stroke="#FFF" stroke-opacity=".16"/>' % (bw - 2, H - 2)
+      + '<rect class="gl" x="1.5" y="1.5" width="%d" height="%d" rx="16.5" fill="none" stroke="%s" stroke-width="3"/>' % (bw - 3, H - 3, shade(c, 0.25))
+      + '<rect x="9" y="9" width="38" height="38" rx="11" fill="url(#t)"/>'
+      + '<rect x="11" y="10.5" width="34" height="14" rx="8" fill="#FFF" opacity=".22"/>'
+      + '<g transform="translate(16 16)">%s</g>' % ICON[key]
+      + '<text x="60" y="35" font-family="%s" font-size="20" font-weight="700" fill="#FFF" textLength="%d" lengthAdjust="spacingAndGlyphs">%s</text>' % (FONT, tw, E(label))
       + '</g></g></svg>')
     open(os.path.join(OUT, n + ".svg"), "w", encoding="utf-8").write(svg)
 print("roles ok")
