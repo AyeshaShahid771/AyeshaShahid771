@@ -8,19 +8,17 @@
   <picture><img src="./assets/cards/key-fullstack.svg" alt="Full Stack Developer" height="54"/></picture>
 </p>
 
-<p align="center">🌸 💖 🌷 💗 🌺 💜 🌼 💙 🌻 🧡 🌹 💚 🌸</p>
-
-## 🌸 About 💖
+## 🌸 About
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
 I build LLM products end to end: agents and RAG pipelines, the fine-tuned models behind them, the APIs that serve them, and the cloud they run on.
 
-- 💖 **Now:** Freelance AI/ML Engineer on Upwork, and Full Stack AI Engineer and Tech Lead at Afryvo Analytics
-- 🌸 **Focus:** agentic systems with LangGraph, retrieval, voice agents, and model fine-tuning with honest evaluation
-- 🌷 **Education:** Bachelor of Software Engineering, University of Management and Technology (GPA 3.8 / 4.0)
+- **Now:** Freelance AI/ML Engineer on Upwork, and Full Stack AI Engineer and Tech Lead at Afryvo Analytics
+- **Focus:** agentic systems with LangGraph, retrieval, voice agents, and model fine-tuning with honest evaluation
+- **Education:** Bachelor of Software Engineering, University of Management and Technology (GPA 3.8 / 4.0)
 
-## 🌷 Highlights 💗
+## 🌷 Highlights
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -40,7 +38,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 
 </details>
 
-## 🌺 Selected projects 💜
+## 🌺 Selected projects
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -66,11 +64,11 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 
 </details>
 
-## 🌼 Tech stack 💙
+## 🌼 Tech stack
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
-**🌸 Agentic AI & LLM engineering** 💕
+**Agentic AI & LLM engineering**
 
 <p>
   <img src="./assets/badges/langchain.svg" data-logo="langchain" alt="LangChain" height="36"/>
@@ -85,7 +83,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/mcp.svg" data-logo="modelcontextprotocol" alt="MCP" height="36"/>
 </p>
 
-**🌷 Models & multimodal** 💕
+**Models & multimodal**
 
 <p>
   <img src="./assets/badges/openai-gpt-4o.svg" data-logo="openai" alt="OpenAI GPT-4o" height="36"/>
@@ -100,7 +98,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/clip-blip.svg" alt="CLIP / BLIP" height="36"/>
 </p>
 
-**🌺 RAG & vector search** 💕
+**RAG & vector search**
 
 <p>
   <img src="./assets/badges/pinecone.svg" alt="Pinecone" height="36"/>
@@ -114,7 +112,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/re-ranking.svg" alt="Re-ranking" height="36"/>
 </p>
 
-**🌼 Fine-tuning & evaluation** 💕
+**Fine-tuning & evaluation**
 
 <p>
   <img src="./assets/badges/oumi.svg" alt="Oumi" height="36"/>
@@ -128,7 +126,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/human-in-the-loop.svg" alt="Human-in-the-loop" height="36"/>
 </p>
 
-**🌻 Machine learning** 💕
+**Machine learning**
 
 <p>
   <img src="./assets/badges/pytorch.svg" data-logo="pytorch" alt="PyTorch" height="36"/>
@@ -142,7 +140,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/plotly.svg" data-logo="plotly" alt="Plotly" height="36"/>
 </p>
 
-**🌹 Backend & data** 💕
+**Backend & data**
 
 <p>
   <img src="./assets/badges/python.svg" data-logo="python" alt="Python" height="36"/>
@@ -159,7 +157,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/convex.svg" alt="Convex" height="36"/>
 </p>
 
-**💮 Cloud & DevOps** 💕
+**Cloud & DevOps**
 
 <p>
   <img src="./assets/badges/aws-sagemaker.svg" data-logo="amazonwebservices" alt="AWS SageMaker" height="36"/>
@@ -173,7 +171,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/nginx.svg" data-logo="nginx" alt="Nginx" height="36"/>
 </p>
 
-**🪷 Frontend & automation** 💕
+**Frontend & automation**
 
 <p>
   <img src="./assets/badges/react.svg" data-logo="react" alt="React" height="36"/>
@@ -186,7 +184,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/selenium.svg" data-logo="selenium" alt="Selenium" height="36"/>
 </p>
 
-**🌸 APIs & security** 💕
+**APIs & security**
 
 <p>
   <img src="./assets/badges/jwt.svg" data-logo="jsonwebtokens" alt="JWT" height="36"/>
@@ -199,7 +197,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="./assets/badges/git.svg" data-logo="git" alt="Git" height="36"/>
 </p>
 
-## 🌻 Experience 🧡
+## 🌻 Experience
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -216,9 +214,9 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 
 </details>
 
-🌼 **Certifications:** SQL and Relational Databases 101 (IBM) · Statistics for Data Science
+**Certifications:** SQL and Relational Databases 101 (IBM) · Statistics for Data Science
 
-## 🌹 GitHub activity 💚
+## 🌹 GitHub activity
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -230,7 +228,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&border_radius=18&background=135,064E3B,0E7490&ring=FFC53D&fire=FB923C&currStreakLabel=FFC53D&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D1FAE5&stroke=FFFFFF" alt="GitHub streak" height="180"/>
 </p>
 
-## 💐 Contact 💌
+## 💐 Contact
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -239,4 +237,4 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
   <a href="https://github.com/AyeshaShahid771"><img src="./assets/badges/github.svg" data-logo="github" alt="GitHub" height="36"/></a>
 </p>
 
-<p align="center">🌸 💖 Thanks for visiting 💖 🌸</p>
+<p align="center">Thanks for visiting 🌸</p>
