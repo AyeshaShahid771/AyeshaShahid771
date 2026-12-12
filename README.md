@@ -216,7 +216,7 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 
 **Certifications:** SQL and Relational Databases 101 (IBM) · Statistics for Data Science
 
-## 🌹 GitHub activity
+## 🌹 Most used languages
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
