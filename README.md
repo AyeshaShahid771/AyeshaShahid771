@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <img src="./assets/cards/key-ai.svg" alt="AI/ML Engineer" height="54"/>
-  <img src="./assets/cards/key-data.svg" alt="Data Engineer" height="54"/>
-  <img src="./assets/cards/key-fullstack.svg" alt="Full Stack Developer" height="54"/>
+  <picture><img src="./assets/cards/key-ai.svg" alt="AI/ML Engineer" height="54"/></picture>
+  <picture><img src="./assets/cards/key-data.svg" alt="Data Engineer" height="54"/></picture>
+  <picture><img src="./assets/cards/key-fullstack.svg" alt="Full Stack Developer" height="54"/></picture>
 </p>
 
 ## About
