@@ -149,28 +149,20 @@ ICON = {
 }
 ROLES = [("role-ai", "ai", "AI/ML Engineer", "#3B5BFF"), ("role-data", "data", "Data Engineer", "#EC4899"), ("role-fullstack", "fullstack", "Full Stack Developer", "#F97316")]
 for i, (n, key, label, c) in enumerate(ROLES):
-    tw = round(len(label) * 10.6); w = tw + 104; H = 56; bw = w - 8
-    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="78" viewBox="0 0 %d 78" role="img" aria-label="%s">' % (w, w, E(label))
+    tw = round(len(label) * 10.2); w = tw + 84; H = 48; bw = w - 8
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="64" viewBox="0 0 %d 64" role="img" aria-label="%s">' % (w, w, E(label))
       + '<style>'
-        '.k{animation:k 9s cubic-bezier(.3,.7,.3,1) %ds infinite}@keyframes k{0%%,10%%,100%%{transform:translateY(0)}3%%,6%%{transform:translateY(6px)}}'
-        '.gl{opacity:0;animation:gl 9s ease-out %ds infinite}@keyframes gl{0%%,3%%{opacity:0}7%%{opacity:1}34%%,100%%{opacity:0}}'
-        '.n{animation:n 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.n2{animation-delay:.6s}.n3{animation-delay:1.2s}@keyframes n{0%%,100%%{transform:scale(.6);opacity:.55}40%%{transform:scale(1);opacity:1}}'
-        '.br{animation:br 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}@keyframes br{0%%,100%%{transform:scaleY(.35)}50%%{transform:scaleY(1)}}'
-        '.ly{animation:ly 2.4s ease-in-out infinite}.lb{animation-name:lb}@keyframes ly{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(-2.5px)}}@keyframes lb{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(2.5px)}}'
-        '@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>' % (i * 3, i * 3)
-      + '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2C5E"/><stop offset="1" stop-color="#0E1B3D"/></linearGradient>'
-      + '<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient></defs>' % (shade(c, 0.2), shade(c, -0.15))
+        '.n{animation:n 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.n2{animation-delay:.8s}.n3{animation-delay:1.6s}@keyframes n{0%%,100%%{transform:scale(.65);opacity:.6}40%%{transform:scale(1);opacity:1}}'
+        '.br{animation:br 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}@keyframes br{0%%,100%%{transform:scaleY(.4)}50%%{transform:scaleY(1)}}'
+        '.ly{animation:ly 3s ease-in-out infinite}.lb{animation-name:lb}@keyframes ly{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(-2px)}}@keyframes lb{0%%,100%%{transform:translateY(0)}50%%{transform:translateY(2px)}}'
+        '@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
+      + '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient></defs>' % (shade(c, 0.08), shade(c, -0.08))
       + '<g transform="translate(4 4)">'
-      + '<rect x="3" y="13" width="%d" height="%d" rx="18" fill="#0E1B3D" opacity=".18"/>' % (bw - 6, H)
-      + '<rect y="8" width="%d" height="%d" rx="18" fill="%s"/>' % (bw, H, shade(c, -0.35))
-      + '<g class="k">'
-      + '<rect width="%d" height="%d" rx="18" fill="url(#g)"/>' % (bw, H)
-      + '<rect x="1" y="1" width="%d" height="%d" rx="17" fill="none" stroke="#FFF" stroke-opacity=".16"/>' % (bw - 2, H - 2)
-      + '<rect class="gl" x="1.5" y="1.5" width="%d" height="%d" rx="16.5" fill="none" stroke="%s" stroke-width="3"/>' % (bw - 3, H - 3, shade(c, 0.25))
-      + '<rect x="9" y="9" width="38" height="38" rx="11" fill="url(#t)"/>'
-      + '<rect x="11" y="10.5" width="34" height="14" rx="8" fill="#FFF" opacity=".22"/>'
-      + '<g transform="translate(16 16)">%s</g>' % ICON[key]
-      + '<text x="60" y="35" font-family="%s" font-size="20" font-weight="700" fill="#FFF" textLength="%d" lengthAdjust="spacingAndGlyphs">%s</text>' % (FONT, tw, E(label))
-      + '</g></g></svg>')
+      + '<rect y="4" width="%d" height="%d" rx="24" fill="%s"/>' % (bw, H, shade(c, -0.4))
+      + '<rect width="%d" height="%d" rx="24" fill="url(#g)"/>' % (bw, H)
+      + '<rect x=".75" y=".75" width="%.1f" height="%.1f" rx="23.25" fill="none" stroke="#FFF" stroke-opacity=".3" stroke-width="1.5"/>' % (bw - 1.5, H - 1.5)
+      + '<g transform="translate(20 12)">%s</g>' % ICON[key]
+      + '<text x="54" y="30.5" font-family="%s" font-size="19" font-weight="600" fill="#FFF" textLength="%d" lengthAdjust="spacingAndGlyphs">%s</text>' % (FONT, tw, E(label))
+      + '</g></svg>')
     open(os.path.join(OUT, n + ".svg"), "w", encoding="utf-8").write(svg)
 print("roles ok")

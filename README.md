@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <img src="./assets/cards/role-ai.svg" alt="AI/ML Engineer" height="62"/>
-  <img src="./assets/cards/role-data.svg" alt="Data Engineer" height="62"/>
-  <img src="./assets/cards/role-fullstack.svg" alt="Full Stack Developer" height="62"/>
+  <img src="./assets/cards/role-ai.svg" alt="AI/ML Engineer" height="54"/>
+  <img src="./assets/cards/role-data.svg" alt="Data Engineer" height="54"/>
+  <img src="./assets/cards/role-fullstack.svg" alt="Full Stack Developer" height="54"/>
 </p>
 
 ## About
@@ -221,14 +221,11 @@ I build LLM products end to end: agents and RAG pipelines, the fine-tuned models
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&bg_color=0E1B3D&title_color=FFC53D&text_color=FFFFFF&icon_color=FFC53D&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&hide_border=true&bg_color=0E1B3D&title_color=FFC53D&text_color=FFFFFF" alt="Top languages" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AyeshaShahid771&show_icons=true&hide_border=true&border_radius=18&bg_color=135,2563EB,7C3AED&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFC53D&ring_color=FFC53D&rank_icon=github" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaShahid771&layout=compact&hide_border=true&border_radius=18&bg_color=135,DB2777,EA580C&title_color=FFFFFF&text_color=FFFFFF" alt="Top languages" height="170"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&background=0E1B3D&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&sideLabels=FFFFFF&currStreakNum=EEF2FF&sideNums=EEF2FF&dates=C9D4FF" alt="GitHub streak" height="170"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyeshaShahid771&bg_color=0E1B3D&color=FFFFFF&line=FFC53D&point=EEF2FF&area=true&hide_border=true" alt="Contribution graph" width="100%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyeshaShahid771&hide_border=true&border_radius=18&background=135,059669,0891B2&ring=FFC53D&fire=FFC53D&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=E6FFFA&stroke=FFFFFF55" alt="GitHub streak" height="170"/>
 </p>
 
 ## Contact
