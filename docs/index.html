@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayesha Shahid — AI/ML Engineer</title>
+<meta name="description" content="Ayesha Shahid builds LLM products end to end: agents, RAG, fine-tuned models, APIs and the cloud they run on.">
+<meta name="theme-color" content="#0B1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1020;--panel:#111A36;--line:#22305E;--ink:#EEF2FF;--soft:#A9B6E3;--blue:#7C9CFF;--amber:#F5C451;--mint:#5EEAD4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+a{color:inherit}
+/* intro curtain */
+#curtain{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center}
+#curtain .count{font-size:clamp(64px,16vw,200px);font-weight:800;letter-spacing:-.04em;color:var(--blue)}
+#curtain .bar{position:absolute;left:0;bottom:0;height:4px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--blue),var(--amber))}
+.no-js #curtain{display:none}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:18px 0;backdrop-filter:blur(10px);background:rgba(11,16,32,.6);border-bottom:1px solid rgba(34,48,94,.6)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav .mark{font-weight:800;letter-spacing:-.02em;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--soft)} nav ul a:hover{color:var(--ink)}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;position:relative;padding:120px 0 64px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.75}
+.hero .wrap{position:relative}
+.eyebrow{color:var(--amber);letter-spacing:.28em;font-size:14px}
+h1{font-size:clamp(56px,11.5vw,168px);line-height:.92;font-weight:800;letter-spacing:-.045em;margin:18px 0 26px}
+h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .ch{display:inline-block;will-change:transform}
+.role{font-size:clamp(16px,2.1vw,24px);color:var(--soft);max-width:34ch}
+.role b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid var(--line);transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue)} .btn:active{transform:translateY(0)}
+.btn.fill{background:var(--blue);color:#0B1020;border-color:var(--blue)} .btn.fill:hover{background:#9AB3FF}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+/* sections */
+section{padding:110px 0}
+h2{font-size:clamp(34px,5.4vw,68px);line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:44px}
+.lede{font-size:clamp(22px,3.3vw,42px);line-height:1.22;letter-spacing:-.02em;font-weight:600;max-width:24ch}
+.lede .w{opacity:.18}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:56px}
+.facts div{background:var(--panel);padding:28px}
+.facts strong{display:block;font-size:clamp(34px,4.6vw,56px);font-weight:800;letter-spacing:-.03em;color:var(--amber)}
+.facts span{color:var(--soft);font-size:15px}
+/* marquee */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:14px;will-change:transform}
+.pill{padding:10px 18px;border:1px solid var(--line);border-radius:999px;font-size:15px;color:var(--soft);background:var(--panel)}
+.pill.hot{color:#0B1020;background:var(--mint);border-color:var(--mint);font-weight:600}
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--blue)}
+.card .k{color:var(--amber);font-size:13px;letter-spacing:.14em}
+.card h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;margin:10px 0 12px}
+.card p{color:var(--soft)}
+.card .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.card .tags span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.card.wide{grid-column:1/-1}
+/* timeline */
+.tl{border-left:2px solid var(--line);padding-left:28px;display:grid;gap:34px;position:relative}
+.tl .fill{position:absolute;left:-2px;top:0;width:2px;height:100%;background:linear-gradient(var(--blue),var(--amber));transform-origin:top;transform:scaleY(0)}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-36px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--blue)}
+.job h3{font-size:clamp(20px,2.3vw,28px);letter-spacing:-.02em}
+.job .when{color:var(--amber);font-size:13px;letter-spacing:.1em}
+.job p{color:var(--soft);max-width:68ch;margin-top:6px}
+/* contact */
+.contact{text-align:center;padding:140px 0}
+.contact h2{font-size:clamp(44px,9vw,128px);margin-bottom:28px}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--soft);font-size:14px}
+@media (max-width:760px){
+  nav ul{gap:14px;font-size:14px} nav ul li.hide{display:none}
+  .grid{grid-template-columns:1fr} .facts{grid-template-columns:1fr}
+  section{padding:76px 0} .wrap{width:calc(100% - 36px)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#curtain{display:none}.lede .w{opacity:1}.tl .fill{transform:none}}
+</style>
+</head>
+<body class="no-js">
+<div id="curtain" aria-hidden="true"><div class="count mono">0</div><div class="bar"></div></div>
+
+<nav><div class="wrap">
+  <a class="mark" href="#top">Ayesha Shahid</a>
+  <ul>
+    <li class="hide"><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li class="hide"><a href="#path">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<main id="top">
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow mono">AI/ML ENGINEER</p>
+    <h1 aria-label="Ayesha Shahid"><span class="line" data-split>Ayesha</span><span class="line" data-split>Shahid</span></h1>
+    <p class="role">I build <b>LLM products end to end</b>: agents and RAG, the fine-tuned models behind them, the APIs that serve them, and the cloud they run on.</p>
+    <div class="cta">
+      <a class="btn fill" href="#work">See the work</a>
+      <a class="btn" href="https://github.com/AyeshaShahid771">GitHub profile</a>
+    </div>
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <p class="lede" data-words>Fine-tuned Qwen and Gemma models that outscored Claude on a blind exam in their target domain, measured on held-out tests and not on training loss.</p>
+  <div class="facts">
+    <div><strong>5+</strong><span>multi-tenant AI SaaS web and mobile apps delivered as Tech Lead</span></div>
+    <div><strong>99.9%</strong><span>uptime across production applications on AWS and GCP</span></div>
+    <div><strong>3.8</strong><span>GPA out of 4.0, Bachelor of Software Engineering, UMT</span></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-label="Technologies">
+  <div class="track mono">
+    <span class="pill hot">LangGraph</span><span class="pill">LangChain</span><span class="pill">LlamaIndex</span><span class="pill">CrewAI</span><span class="pill">AutoGen</span><span class="pill hot">RAG</span><span class="pill">Pinecone</span><span class="pill">pgvector</span><span class="pill">Qdrant</span><span class="pill hot">Fine-tuning</span><span class="pill">Oumi</span><span class="pill">LoRA / QLoRA</span><span class="pill">PyTorch</span><span class="pill hot">FastAPI</span><span class="pill">PostgreSQL</span><span class="pill">Redis</span><span class="pill">Docker</span><span class="pill">Kubernetes</span><span class="pill hot">AWS</span><span class="pill">GCP</span><span class="pill">Terraform</span><span class="pill">React</span><span class="pill">Next.js</span><span class="pill">React Native</span><span class="pill">Stripe</span>
+  </div>
+</div>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="grid">
+    <article class="card wide"><p class="k mono">LEAD MARKETPLACE</p><h3>Tiger Leads</h3>
+      <p>A FastAPI REST API with 15+ endpoints serving 1,000+ users at under 200 ms. JWT with refresh-token rotation and two-factor authentication. A Stripe credit system processing $50K+ in monthly transactions, deployed on GCP with zero-downtime releases.</p>
+      <div class="tags mono"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>GCP</span><span>Docker</span><span>Stripe</span></div></article>
+    <article class="card"><p class="k mono">VOICE AI</p><h3>FitnessFlex</h3>
+      <p>A voice-first personal trainer. A LangGraph agent pipeline with VAPI holds real-time spoken coaching sessions for 1,000+ users, at 92% recognition accuracy and under 250 ms end to end.</p>
+      <div class="tags mono"><span>LangGraph</span><span>VAPI</span><span>Next.js</span><span>Convex</span></div></article>
+    <article class="card"><p class="k mono">MANUFACTURING SAAS</p><h3>ManuAI</h3>
+      <p>Multi-tenant quality control: real-time production monitoring and Statistical Process Control, a cross-platform mobile app, Stripe billing and LangGraph agents for quality workflows.</p>
+      <div class="tags mono"><span>FastAPI</span><span>React Native</span><span>PostgreSQL</span><span>LangGraph</span></div></article>
+    <article class="card"><p class="k mono">WORKFLOW SAAS</p><h3>Alliance Permitting</h3>
+      <p>Permit management, lead pipeline and client messaging in one dashboard. Stateful multi-step review agents flag missing or incorrect documents.</p>
+      <div class="tags mono"><span>React</span><span>Electron</span><span>FastAPI</span><span>LangGraph</span></div></article>
+    <article class="card"><p class="k mono">MULTI-AGENT CRM</p><h3>Carbon Savers</h3>
+      <p>A supervisor agent routes work to a RAG knowledge agent, a sales agent that runs SQL, and an issue resolver with human-in-the-loop escalation.</p>
+      <div class="tags mono"><span>LangGraph</span><span>LiveKit</span><span>Deepgram</span><span>MCP</span></div></article>
+  </div>
+</div></section>
+
+<section id="path"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl"><div class="fill"></div>
+    <div class="job"><p class="when mono">SEP 2026 – PRESENT</p><h3>Freelance AI/ML Engineer · Upwork</h3><p>Fine-tuning Qwen2.5-7B and Gemma with Oumi, building evaluation pipelines with held-out test sets, and shipping LLM applications that connect OpenAI, Anthropic and open-source models to client backends.</p></div>
+    <div class="job"><p class="when mono">SEP 2025 – PRESENT</p><h3>Full Stack AI Engineer, Tech Lead · Afryvo Analytics</h3><p>LLM integrations, RAG pipelines and voice agents. Leading cross-functional teams on multi-tenant AI SaaS, deployed on AWS and GCP with Docker and CI/CD.</p></div>
+    <div class="job"><p class="when mono">SEP 2025</p><h3>Backend AI Engineer · Appsians</h3><p>FastAPI backend services with ML and LLM-powered automation, containerised with Docker.</p></div>
+    <div class="job"><p class="when mono">JUL 2024 – JUL 2025</p><h3>Software Engineer · Fiverr</h3><p>Full-stack and Python projects for international clients, from requirements through deployment and support.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Let's build it.</h2>
+  <div class="cta">
+    <a class="btn fill" href="mailto:ayeshashahid771771@gmail.com">Email me</a>
+    <a class="btn" href="https://github.com/AyeshaShahid771">GitHub</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap mono">© Ayesha Shahid</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+document.body.classList.remove("no-js");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const hasGsap = typeof gsap !== "undefined";
+const curtain = document.getElementById("curtain");
+
+// split helpers
+document.querySelectorAll("[data-split]").forEach(el => {
+  el.innerHTML = [...el.textContent].map(c => `<span class="ch" aria-hidden="true">${c}</span>`).join("");
+});
+document.querySelectorAll("[data-words]").forEach(el => {
+  el.innerHTML = el.textContent.trim().split(/\s+/).map(w => `<span class="w">${w}</span>`).join(" ");
+});
+
+if (!hasGsap || reduce) {
+  curtain.remove();
+  document.querySelectorAll(".lede .w").forEach(w => w.style.opacity = 1);
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+  // intro: count up, wipe the curtain, then the name rises letter by letter
+  const count = { v: 0 }, num = curtain.querySelector(".count");
+  const intro = gsap.timeline({ defaults: { ease: "power3.out" } });
+  intro.to(count, { v: 100, duration: 1.1, ease: "power2.inOut", onUpdate: () => num.textContent = Math.round(count.v) })
+       .to(curtain.querySelector(".bar"), { scaleX: 1, duration: 1.1, ease: "power2.inOut" }, 0)
+       .to(curtain, { yPercent: -100, duration: .8, ease: "power4.inOut", onComplete: () => curtain.remove() })
+       .from("h1 .ch", { yPercent: 110, duration: .9, stagger: .035 }, "-=.35")
+       .from(".eyebrow", { opacity: 0, y: 14, duration: .5 }, "-=.7")
+       .from(".role", { opacity: 0, y: 18, duration: .6 }, "-=.45")
+       .from(".cta .btn", { opacity: 0, y: 16, duration: .5, stagger: .08 }, "-=.35")
+       .from("nav", { yPercent: -100, duration: .6 }, "-=.6");
+
+  // the statement lights up word by word as it scrolls through
+  gsap.to(".lede .w", { opacity: 1, stagger: .08, ease: "none",
+    scrollTrigger: { trigger: ".lede", start: "top 78%", end: "bottom 45%", scrub: true } });
+  gsap.from(".facts div", { opacity: 0, y: 30, duration: .7, stagger: .12, ease: "power3.out",
+    scrollTrigger: { trigger: ".facts", start: "top 85%" } });
+
+  // marquee: a steady loop
+  const track = document.querySelector(".marquee .track");
+  track.innerHTML += track.innerHTML;
+  gsap.to(track, { xPercent: -50, duration: 38, ease: "none", repeat: -1 });
+
+  gsap.utils.toArray(".card").forEach(c => gsap.from(c, { opacity: 0, y: 44, duration: .8, ease: "power3.out",
+    scrollTrigger: { trigger: c, start: "top 88%" } }));
+  gsap.utils.toArray("h2").forEach(h => gsap.from(h, { opacity: 0, y: 30, duration: .7, ease: "power3.out",
+    scrollTrigger: { trigger: h, start: "top 88%" } }));
+  gsap.to(".tl .fill", { scaleY: 1, ease: "none",
+    scrollTrigger: { trigger: ".tl", start: "top 70%", end: "bottom 60%", scrub: true } });
+  gsap.utils.toArray(".job").forEach(j => gsap.from(j, { opacity: 0, x: -20, duration: .6,
+    scrollTrigger: { trigger: j, start: "top 85%" } }));
+}
+
+// hero background: a quiet network of nodes, like an agent graph
+(() => {
+  const cv = document.getElementById("net"), ctx = cv.getContext("2d");
+  let w, h, pts = [], dpr = Math.min(devicePixelRatio || 1, 2);
+  function size() {
+    w = cv.clientWidth; h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(70, (w * h) / 22000));
+    pts = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h,
+      vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 }));
+  }
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1; }
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 150) { ctx.strokeStyle = `rgba(124,156,255,${.22 * (1 - d / 150)})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    ctx.fillStyle = "rgba(245,196,81,.75)";
+    for (const p of pts) { ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 6.283); ctx.fill(); }
+    if (!reduce) requestAnimationFrame(draw);
+  }
+  addEventListener("resize", size); size(); draw();
+})();
+</script>
+</body>
+</html>
